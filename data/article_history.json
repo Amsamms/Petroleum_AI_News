@@ -1,25 +1,5 @@
 {
   "articles": {
-    "b6738cad16d2ad979ff026a6c1451bf1": {
-      "title_preview": "Jamnagar\u2019s AI leap: Anant Ambani says Reliance is building world\u2019s first autonom",
-      "date_sent": "2026-10-15T10:39:39.684969"
-    },
-    "62a0e6309896f2071cc8a6293d344f9f": {
-      "title_preview": "Emerson and Aramco deploy refinery AI model to tighten planning accuracy - TechI",
-      "date_sent": "2026-10-15T10:39:39.684969"
-    },
-    "ad45d389bf32df28acfe4a3bad9c9367": {
-      "title_preview": "Hydrocarbon Processing launches AI platform to accelerate decisions in the downs",
-      "date_sent": "2026-10-15T10:39:39.684969"
-    },
-    "a678e629ca14264ae9f1629bab45671f": {
-      "title_preview": "Amid global oil volatility: MIT-WPU develops AI models to boost recovery, foreca",
-      "date_sent": "2026-10-15T10:39:39.684969"
-    },
-    "5f4aa2844d992220540034ca1f3ea578": {
-      "title_preview": "Machine-learning-based prediction of pipe-sticking events in petroleum drilling ",
-      "date_sent": "2026-10-15T10:39:39.684969"
-    },
     "b16f2f398f5f1b1da939d0b36969a70b": {
       "title_preview": "AI Transforms Oil Refining Through Intelligent Process Control - megaproject.com",
       "date_sent": "2026-10-22T10:56:57.610612"
@@ -99,7 +79,27 @@
     "ac49245411879937e3bf9dfa02a72c00": {
       "title_preview": "Application of supervised machine learning and unsupervised data compression mod",
       "date_sent": "2026-11-12T14:25:36.964626"
+    },
+    "d4f99398aa8f86f785d68d90dfabfca7": {
+      "title_preview": "Honeywell Targets $60M in Refinery Savings With Physics-Informed AI at World's L",
+      "date_sent": "2026-11-19T15:00:21.591058"
+    },
+    "62a0e6309896f2071cc8a6293d344f9f": {
+      "title_preview": "Emerson and Aramco deploy refinery AI model to tighten planning accuracy - TechI",
+      "date_sent": "2026-11-19T15:00:21.591058"
+    },
+    "76675c997eaec21a8321a2b755bf6e2c": {
+      "title_preview": "Halliburton Launches AI Tool for Oil, Gas Investment Decisions - Moomoo",
+      "date_sent": "2026-11-19T15:00:21.591058"
+    },
+    "ad45d389bf32df28acfe4a3bad9c9367": {
+      "title_preview": "Hydrocarbon Processing launches AI platform to accelerate decisions in the downs",
+      "date_sent": "2026-11-19T15:00:21.591058"
+    },
+    "080cad812b5c33156bc5352480d8ad88": {
+      "title_preview": "Application of Machine Learning in Hydraulic Fracturing: A Review - ACS Publicat",
+      "date_sent": "2026-11-19T15:00:21.591058"
     }
   },
-  "last_updated": "2026-11-12T14:25:36.964705"
+  "last_updated": "2026-11-19T15:00:21.591146"
 }
